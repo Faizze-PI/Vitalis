@@ -159,7 +159,7 @@ dependencies {
     // WorkManager's Java API exposes ListenableFuture. Flutter's dependency
     // graph selects Guava's empty conflict-avoidance marker, so provide the
     // Android Guava implementation explicitly for the host Java sources.
-    implementation("com.google.guava:guava:33.7.2-android")
+    implementation("com.google.guava:guava:33.8.0-android")
     testImplementation("junit:junit:4.13.2")
     testImplementation("androidx.test:core:1.7.0")
     testImplementation("androidx.work:work-testing:$workManagerVersion")
